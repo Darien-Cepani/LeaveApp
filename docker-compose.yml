@@ -1,0 +1,48 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: leaveapp-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: leave_db
+      MYSQL_USER: leave_user
+      MYSQL_PASSWORD: leave_pass
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  mailhog:
+    image: mailhog/mailhog
+    container_name: leaveapp-mailhog
+    restart: unless-stopped
+    ports:
+      - "1025:1025"  # SMTP
+      - "8025:8025"  # Web UI
+
+  backend:
+    build:
+      context: ./Backend
+    container_name: leaveapp-backend
+    depends_on:
+      - db
+      - mailhog
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build:
+      context: ./Frontend
+    container_name: leaveapp-frontend
+    environment:
+      VITE_API_BASE_URL: http://backend:8080/api
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+
+volumes:
+  mysql_data:

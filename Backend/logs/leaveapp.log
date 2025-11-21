@@ -1,0 +1,18 @@
+2025-11-21 02:27:53 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 32852 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:27:53 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:32:34 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 35568 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:32:34 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:34:38 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 18944 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:34:38 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:36:20 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 37048 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:36:20 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:36:23 INFO  [main] AppApplication - Started AppApplication in 3.664 seconds (process running for 4.198)
+2025-11-21 02:41:55 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 34908 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:41:55 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:41:59 INFO  [main] AppApplication - Started AppApplication in 3.895 seconds (process running for 4.419)
+2025-11-21 02:44:02 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 45848 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:44:02 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:44:06 INFO  [main] AppApplication - Started AppApplication in 3.779 seconds (process running for 4.31)
+2025-11-21 02:47:15 INFO  [main] AppApplication - Starting AppApplication using Java 21.0.9 with PID 11144 (C:\Users\Darien\Desktop\LeaveApp\Backend\target\classes started by Darien in C:\Users\Darien\Desktop\LeaveApp\Backend)
+2025-11-21 02:47:15 INFO  [main] AppApplication - The following 1 profile is active: "mysql"
+2025-11-21 02:47:19 INFO  [main] AppApplication - Started AppApplication in 4.119 seconds (process running for 4.66)
